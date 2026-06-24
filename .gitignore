@@ -1,0 +1,9 @@
+__pycache__/
+.claude/
+.vscode/
+models/*.pth
+outputs/
+*.pdf
+*.docx
+*.doc
+实验报告材料/
